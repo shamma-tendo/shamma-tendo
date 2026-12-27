@@ -1,6 +1,8 @@
 <p align="center">
   <a href="https://github.com/shamma-tendo">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=474&text=Shamma's%20 Stack" alt="Shamma's Stack" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=2ea043&center=true&vCenter=true&width=520&height=56&lines=Shamma's%20Stack" alt="Shamma's Stack" />
+</p>
   </a>
 </p>
 <p align="center">
